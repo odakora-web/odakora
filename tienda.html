@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odakora · Primera colección</title>
+<meta name="description" content="Tops de mujer únicos, hechos en pocas unidades. Primera colección Odakora.">
+<meta name="theme-color" content="#4A3A33">
+<meta property="og:title" content="Odakora · Primera colección">
+<meta property="og:description" content="Tops de mujer únicos, hechos en pocas unidades.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&family=Red+Hat+Display:wght@300;400;500;600&family=Urbanist:wght@300;400;500;600&display=swap">
+<style>
+body{margin:0;background:#F4EEE4;color:#4A3A33;font-family:system-ui,sans-serif}
+::selection{background:#4A3A33;color:#F4EEE4}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.odk-f-montserrat,.odk-f-montserrat .odk-d{font-family:'Montserrat',system-ui,sans-serif}
+.odk-f-outfit,.odk-f-outfit .odk-d{font-family:'Outfit',system-ui,sans-serif}
+.odk-f-redhat,.odk-f-redhat .odk-d{font-family:'Red Hat Display',system-ui,sans-serif}
+.odk-f-urbanist,.odk-f-urbanist .odk-d{font-family:'Urbanist',system-ui,sans-serif}
+.odk-s{font-family:inherit}
+.odk-ul{text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+.odk-ul:hover{text-decoration-thickness:2px}
+.odk-nav a:hover{text-decoration:underline;text-underline-offset:.35em}
+.odk-nav button.odk-navbtn:hover{text-decoration:underline;text-underline-offset:.35em}
+.odk-pill{transition:background .2s ease}
+.odk-pill:hover{background:#5E4D45!important}
+.odk-pill-line{transition:background .2s ease,color .2s ease}
+.odk-pill-line:hover{background:#4A3A33!important;color:#F4EEE4!important}
+.odk-pill-cream{transition:background .2s ease}
+.odk-pill-cream:hover{background:#FFFFFF!important}
+.odk-rail{scrollbar-width:thin;scrollbar-color:#4A3A33 #DDD2C1}
+.odk-cartbtn{transition:background .2s ease,color .2s ease}
+.odk-cartbtn:hover{background:#F4EEE4!important;color:#4A3A33!important}
+@keyframes odk-rise{from{clip-path:inset(100% 0 0 0);transform:translateY(32px)}to{clip-path:inset(0 0 0 0);transform:none}}
+.odk-rise{animation:odk-rise 1.2s cubic-bezier(.16,1,.3,1) both}
+@media (prefers-reduced-motion:reduce){.odk-rise{animation:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:32px;font-family:system-ui,sans-serif">Activa JavaScript para ver la tienda. Escríbenos por WhatsApp al +56 9 8424 7199.</p></noscript>
+<script type="text/template" id="tpl">
+
+<div class="odk-f-{{fuenteClave}}" style="background: #F4EEE4; color: #4A3A33; line-height: 1.5; overflow-x: hidden">
+
+<!-- Portada -->
+<div style="position: relative; background: #4A3A33; color: #F4EEE4; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: #4A3A33"></div>
+
+<div style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; min-height: 860px; padding: 0 clamp(20px, 4vw, 48px) 72px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding: 14px 0">
+<div class="odk-d" style="font-weight: 500; font-size: 20px; letter-spacing: 0.4em">ODAKORA</div>
+<div class="odk-nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase">
+<sc-if value="{{ salio }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px">
+<button type="button" class="odk-navbtn" onClick="{{ irDrop }}" style="min-height: 44px; box-sizing: border-box; padding: 14px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer">Colección</button>
+<sc-if value="{{ puedeComprar }}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px"><button type="button" class="odk-navbtn" onClick="{{ irComoComprar }}" style="min-height: 44px; box-sizing: border-box; padding: 14px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer">Cómo comprar</button>
+<button type="button" class="odk-cartbtn" onClick="{{ abrirCarrito }}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 20px; border: 1.5px solid currentColor; border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Carrito ({{ totalItems }})</button></div></sc-if>
+</div>
+</sc-if>
+<a href="https://www.instagram.com/odakora_/" style="text-decoration: none; padding: 14px 0">Instagram</a>
+</div>
+</div>
+
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center">
+
+<sc-if value="{{ enCuenta }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 44px; width: 100%">
+<div class="odk-d odk-rise" style="font-weight: 500; font-size: clamp(36px, 7.6vw, 120px); line-height: 1.04; letter-spacing: 0.05em; text-transform: uppercase; text-wrap: balance">Primera colección <span style="color: #D9CEBF">próximamente</span></div>
+<a class="odk-pill-cream" href="https://wa.me/56984247199?text=Hola!%20Quiero%20que%20me%20avisen%20cuando%20salga%20la%20primera%20colecci%C3%B3n%20de%20Odakora." style="display: inline-flex; align-items: center; gap: 12px; min-height: 54px; box-sizing: border-box; padding: 0 34px; border-radius: 999px; background: #F4EEE4; color: #4A3A33; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase">Avisarme por WhatsApp
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+<p class="odk-d" style="margin: 0; font-weight: 400; font-size: clamp(15px, 1.5vw, 19px); line-height: 1.6; letter-spacing: 0.18em; text-transform: uppercase; text-wrap: balance">Tops únicos, hechos en pocas unidades.</p>
+</div>
+</sc-if>
+
+<sc-if value="{{ salio }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 40px; width: 100%">
+<div class="odk-d odk-rise" style="font-weight: 400; font-size: clamp(32px, 5.4vw, 80px); line-height: 1.08; letter-spacing: 0.05em; text-transform: uppercase; text-wrap: balance">La primera colección <span style="color: #D9CEBF">{{ heroFinal }}</span></div>
+<button type="button" class="odk-pill-cream" onClick="{{ irDrop }}" style="display: inline-flex; align-items: center; gap: 12px; min-height: 54px; box-sizing: border-box; padding: 0 34px; border-radius: 999px; background: #F4EEE4; color: #4A3A33; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; border: 0; cursor: pointer; font-family: inherit">Ver la colección
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+<p class="odk-d" style="margin: 0; font-weight: 400; font-size: clamp(15px, 1.5vw, 19px); line-height: 1.6; letter-spacing: 0.18em; text-transform: uppercase; text-wrap: balance">Tops únicos, hechos en pocas unidades.</p>
+</div>
+</sc-if>
+</div>
+
+</div>
+</div>
+
+<!-- Se desbloquea al terminar la cuenta regresiva -->
+<sc-if value="{{ salio }}" hint-placeholder-val="{{ false }}">
+<div>
+
+<!-- Drop 01 -->
+<div id="drop" style="max-width: 1280px; margin: 0 auto; padding: 32px clamp(20px, 4vw, 48px) 112px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 64px; padding-bottom: 56px">
+<h2 class="odk-d" style="margin: 0; font-weight: 500; font-size: clamp(36px, 6vw, 84px); line-height: 1; letter-spacing: 0.06em; text-transform: uppercase">Colección</h2>
+<p style="margin: 0; max-width: 34ch; font-size: 18px; color: #6F625A">{{ textoColeccion }}</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 56px 24px">
+<sc-for list="{{ productos }}" as="p" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: {{ p.bg }}; border-radius: 22px; overflow: hidden; {{ p.estiloMarco }}">
+<sc-if value="{{ p.tieneImg }}" hint-placeholder-val="{{ false }}">
+<img loading="lazy" decoding="async" src="{{ p.img }}" alt="{{ p.nombre }}" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; {{ p.estiloImg }}">
+</sc-if>
+<div class="odk-d" style="position: absolute; left: 20px; top: 14px; font-weight: 300; font-size: 32px; line-height: 1; color: {{ p.fg }}">{{ p.num }}</div>
+<sc-if value="{{ p.agotado }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; right: 14px; top: 14px; padding: 6px 12px; border-radius: 999px; background: #F4EEE4; color: #4A3A33; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase">Agotado</div>
+</sc-if>
+<sc-if value="{{ p.variasFotos }}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{ p.siguienteFoto }}" aria-label="Ver otra foto de {{ p.nombre }}" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer"></button>
+<div style="position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 6px; pointer-events: none">
+<sc-for list="{{ p.puntos }}" as="d" hint-placeholder-count="2">
+<span style="{{ d.estilo }}"></span>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ p.sinImg }}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; left: 20px; right: 20px; bottom: 16px; font-size: 14px; color: {{ p.fgSuave }}">{{ p.fotoNota }}</div>
+</sc-if>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px">
+<div class="odk-d" style="font-size: 17px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.3">{{ p.nombre }}</div>
+<div style="font-size: 18px; font-weight: 500">{{ p.precioTexto }}</div>
+</div>
+<div class="odk-s" style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #6F625A">{{ p.colorLinea }}</div>
+<sc-if value="{{ p.variasColores }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ p.colores }}" as="c" hint-placeholder-count="2">
+<button type="button" onClick="{{ c.elegir }}" aria-pressed="{{ c.elegida }}" style="{{ c.estilo }}">{{ c.nombre }}</button>
+</sc-for>
+</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div class="odk-s" style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #6F625A">Talla</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ p.tallas }}" as="t" hint-placeholder-count="3">
+<button type="button" onClick="{{ t.elegir }}" aria-pressed="{{ t.elegida }}" aria-label="Talla {{ t.nombre }}" style="{{ t.estilo }}">{{ t.nombre }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ p.faltaTalla }}" hint-placeholder-val="{{ false }}">
+<div class="odk-s" style="font-size: 14px; font-weight: 500; color: #8A3B2E">Elige una talla para agregarlo.</div>
+</sc-if>
+</div>
+<button type="button" class="{{ p.claseBoton }}" onClick="{{ p.agregar }}" aria-disabled="{{ p.agotado }}" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 50px; box-sizing: border-box; padding: 0 24px; border: 1.5px solid #4A3A33; border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; {{ p.estiloBoton }}">{{ p.textoBoton }}
+<sc-if value="{{ p.disponible }}" hint-placeholder-val="{{ true }}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"></path></svg></sc-if></button>
+</div>
+</sc-for>
+
+</div>
+
+<div style="margin-top: 72px; padding: 28px 0; border-top: 1px solid rgba(74,58,51,0.35); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 40px">
+<p class="odk-d" style="margin: 0; flex: 1 1 320px; font-size: clamp(18px, 2.2vw, 26px); font-weight: 500; letter-spacing: 0.08em; line-height: 1.3; text-transform: uppercase; text-wrap: balance">Estén atentas a nuestro Instagram: en los próximos días habrá novedades de colores y modelos.</p>
+<a class="odk-ul" href="https://www.instagram.com/odakora_/" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; color: inherit">@Odakora_</a>
+</div>
+</div>
+
+<sc-if value="{{ puedeComprar }}" hint-placeholder-val="{{ true }}">
+<div>
+<!-- Frase -->
+<div style="background: #4A3A33; color: #F4EEE4">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 64px">
+<h2 class="odk-d" style="flex: 2 1 420px; min-width: 0; margin: 0; font-weight: 500; font-size: clamp(28px, 4.2vw, 60px); line-height: 1.12; letter-spacing: 0.04em; text-transform: uppercase; text-wrap: balance">Cada top es único. <span style="color: #D9CEBF">Si te gusta uno, no lo dejes pasar.</span></h2>
+</div>
+</div>
+
+<!-- Cómo comprar -->
+<div id="como-comprar" style="background: #EAE1D3">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<h2 class="odk-d" style="margin: 0; font-weight: 500; font-size: clamp(36px, 6vw, 84px); line-height: 1; letter-spacing: 0.06em; text-transform: uppercase">Cómo comprar</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 32px">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(74,58,51,0.35)">
+<div class="odk-d" style="font-weight: 300; font-size: 56px; line-height: 1">1</div>
+<div class="odk-d" style="font-size: 18px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.3">Elige talla y color</div>
+<div style="font-size: 17px; color: #6F625A; max-width: 34ch">Elige tu top, tu talla y tu color, y agrégalo al carrito.</div>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(74,58,51,0.35)">
+<div class="odk-d" style="font-weight: 300; font-size: 56px; line-height: 1">2</div>
+<div class="odk-d" style="font-size: 18px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.3">Envía tu pedido</div>
+<div style="font-size: 17px; color: #6F625A; max-width: 34ch">Con un toque se abre WhatsApp con el resumen de tu pedido listo para enviar.</div>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(74,58,51,0.35)">
+<div class="odk-d" style="font-weight: 300; font-size: 56px; line-height: 1">3</div>
+<div class="odk-d" style="font-size: 18px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.3">Recíbelo</div>
+<div style="font-size: 17px; color: #6F625A; max-width: 34ch">Coordinamos el pago y el envío contigo por WhatsApp.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+</div>
+</sc-if>
+
+<!-- Contacto -->
+<div id="contacto" style="background: #4A3A33; color: #F4EEE4">
+<div style="max-width: 1280px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 48px) 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 48px 64px">
+<h2 class="odk-d" style="flex: 1 1 380px; min-width: 0; margin: 0; font-weight: 500; font-size: clamp(36px, 6vw, 84px); line-height: 1; letter-spacing: 0.06em; text-transform: uppercase">Escríbenos</h2>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column">
+<a class="odk-ul" href="https://wa.me/56984247199" style="display: flex; flex-direction: column; gap: 4px; padding: 22px 0; border-top: 1px solid rgba(244,238,228,0.3); text-decoration: none"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #CFC3B5">WhatsApp</span><span class="odk-d" style="font-size: 26px; font-weight: 500; letter-spacing: 0.06em; line-height: 1.1">+56 9 8424 7199</span></a>
+<a class="odk-ul" href="https://www.instagram.com/odakora_/" style="display: flex; flex-direction: column; gap: 4px; padding: 22px 0; border-top: 1px solid rgba(244,238,228,0.3); border-bottom: 1px solid rgba(244,238,228,0.3); text-decoration: none"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #CFC3B5">Instagram</span><span class="odk-d" style="font-size: 26px; font-weight: 500; letter-spacing: 0.06em; line-height: 1.1">@Odakora_</span></a>
+</div>
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 48px) 0; box-sizing: border-box">
+<div class="odk-d" style="font-weight: 500; font-size: clamp(48px, 15vw, 220px); line-height: 0.95; letter-spacing: -0.01em; white-space: nowrap">Odakora</div>
+</div>
+<div class="odk-s" style="max-width: 1280px; margin: 0 auto; padding: 24px clamp(20px, 4vw, 48px) 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #CFC3B5">
+<div>Tops de mujer · Santiago, Chile</div>
+<div>© 2026 Odakora</div>
+</div>
+</div>
+
+
+<!-- Carrito: botón flotante y panel (solo cuando el drop está disponible) -->
+<sc-if value="{{ salio }}" hint-placeholder-val="{{ false }}">
+<div>
+
+<sc-if value="{{ mostrarFlotante }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="odk-pill" onClick="{{ abrirCarrito }}" style="position: fixed; right: 20px; bottom: 20px; z-index: 40; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; padding: 0 26px; border: 0; border-radius: 999px; background: #4A3A33; color: #F4EEE4; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; box-shadow: 0 10px 30px rgba(74,58,51,0.35)">Ver carrito ({{ totalItems }})</button>
+</sc-if>
+
+<sc-if value="{{ carritoAbierto }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 60; display: flex; justify-content: flex-end">
+<button type="button" onClick="{{ cerrarCarrito }}" aria-label="Cerrar carrito" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; border: 0; padding: 0; background: rgba(74,58,51,0.5); cursor: pointer"></button>
+<div role="dialog" aria-modal="true" aria-label="Carrito de compras" style="position: relative; width: min(460px, 100%); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #F4EEE4; color: #4A3A33">
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 12px 12px 24px; border-bottom: 1px solid rgba(74,58,51,0.2)">
+<div class="odk-d" style="font-size: 16px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase">Tu carrito</div>
+<button type="button" onClick="{{ cerrarCarrito }}" aria-label="Cerrar carrito" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: inherit; cursor: pointer">
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"></path></svg></button>
+</div>
+
+<div style="flex: 1; overflow-y: auto; padding: 0 24px">
+<sc-if value="{{ sinItems }}" hint-placeholder-val="{{ false }}">
+<div style="padding: 48px 0; font-size: 17px; color: #6F625A">Tu carrito está vacío. Elige un top de la colección, escoge tu talla y agrégalo.</div>
+</sc-if>
+<sc-for list="{{ lineas }}" as="l" hint-placeholder-count="2">
+<div style="display: flex; gap: 16px; padding: 20px 0; border-bottom: 1px solid rgba(74,58,51,0.18)">
+<div style="position: relative; flex: 0 0 76px; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; background: {{ l.bg }}">
+<sc-if value="{{ l.tieneImg }}" hint-placeholder-val="{{ false }}">
+<img src="{{ l.img }}" alt="{{ l.nombre }}" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
+</sc-if>
+</div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<div class="odk-d" style="font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.3">{{ l.nombre }}</div>
+<div class="odk-s" style="font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #6F625A">{{ l.tallaTexto }} · {{ l.color }}</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
+<div style="display: flex; align-items: center; gap: 2px">
+<button type="button" onClick="{{ l.menos }}" aria-label="Quitar una unidad" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 22px; cursor: pointer">−</button>
+<div style="min-width: 28px; text-align: center; font-size: 16px; font-weight: 500; font-variant-numeric: tabular-nums">{{ l.qty }}</div>
+<button type="button" onClick="{{ l.mas }}" aria-label="Agregar una unidad" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 22px; cursor: pointer">+</button>
+</div>
+<div style="font-size: 16px; font-weight: 500">{{ l.precioTexto }}</div>
+</div>
+<button type="button" class="odk-ul" onClick="{{ l.quitar }}" style="align-self: flex-start; border: 0; background: none; padding: 12px 0; font: inherit; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6F625A; cursor: pointer">Quitar</button>
+</div>
+</div>
+</sc-for>
+</div>
+
+<sc-if value="{{ hayItems }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 20px 24px 24px; border-top: 1px solid rgba(74,58,51,0.2)">
+<sc-if value="{{ hayAviso }}" hint-placeholder-val="{{ false }}">
+<div class="odk-s" style="font-size: 14px; font-weight: 500; color: #8A3B2E">{{ aviso }}</div>
+</sc-if>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px">
+<div class="odk-s" style="font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #6F625A">Total</div>
+<div class="odk-d" style="font-size: 22px; font-weight: 500">{{ totalTexto }}</div>
+</div>
+<div style="font-size: 14px; color: #6F625A">El envío y el pago se coordinan por WhatsApp. Antes de pagar te confirmamos que tus tops sigan disponibles.</div>
+<a class="odk-pill" href="{{ linkWhatsapp }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 54px; box-sizing: border-box; padding: 0 28px; border-radius: 999px; background: #4A3A33; color: #F4EEE4; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase">Pedir por WhatsApp
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+</div>
+</sc-if>
+
+</div>
+</div>
+</sc-if>
+
+</div>
+</sc-if>
+
+</div>
+</script>
+<script>(function(global,factory){typeof exports==="object"&&typeof module!=="undefined"?module.exports=factory():typeof define==="function"&&define.amd?define(factory):(global=global||self,global.morphdom=factory())})(this,function(){"use strict";var DOCUMENT_FRAGMENT_NODE=11;function morphAttrs(fromNode,toNode){var toNodeAttrs=toNode.attributes;var attr;var attrName;var attrNamespaceURI;var attrValue;var fromValue;if(toNode.nodeType===DOCUMENT_FRAGMENT_NODE||fromNode.nodeType===DOCUMENT_FRAGMENT_NODE){return}for(var i=toNodeAttrs.length-1;i>=0;i--){attr=toNodeAttrs[i];attrName=attr.name;attrNamespaceURI=attr.namespaceURI;attrValue=attr.value;if(attrNamespaceURI){attrName=attr.localName||attrName;fromValue=fromNode.getAttributeNS(attrNamespaceURI,attrName);if(fromValue!==attrValue){if(attr.prefix==="xmlns"){attrName=attr.name}fromNode.setAttributeNS(attrNamespaceURI,attrName,attrValue)}}else{fromValue=fromNode.getAttribute(attrName);if(fromValue!==attrValue){fromNode.setAttribute(attrName,attrValue)}}}var fromNodeAttrs=fromNode.attributes;for(var d=fromNodeAttrs.length-1;d>=0;d--){attr=fromNodeAttrs[d];attrName=attr.name;attrNamespaceURI=attr.namespaceURI;if(attrNamespaceURI){attrName=attr.localName||attrName;if(!toNode.hasAttributeNS(attrNamespaceURI,attrName)){fromNode.removeAttributeNS(attrNamespaceURI,attrName)}}else{if(!toNode.hasAttribute(attrName)){fromNode.removeAttribute(attrName)}}}}var range;var NS_XHTML="http://www.w3.org/1999/xhtml";var doc=typeof document==="undefined"?undefined:document;var HAS_TEMPLATE_SUPPORT=!!doc&&"content"in doc.createElement("template");var HAS_RANGE_SUPPORT=!!doc&&doc.createRange&&"createContextualFragment"in doc.createRange();function createFragmentFromTemplate(str){var template=doc.createElement("template");template.innerHTML=str;return template.content.childNodes[0]}function createFragmentFromRange(str){if(!range){range=doc.createRange();range.selectNode(doc.body)}var fragment=range.createContextualFragment(str);return fragment.childNodes[0]}function createFragmentFromWrap(str){var fragment=doc.createElement("body");fragment.innerHTML=str;return fragment.childNodes[0]}function toElement(str){str=str.trim();if(HAS_TEMPLATE_SUPPORT){return createFragmentFromTemplate(str)}else if(HAS_RANGE_SUPPORT){return createFragmentFromRange(str)}return createFragmentFromWrap(str)}function compareNodeNames(fromEl,toEl){var fromNodeName=fromEl.nodeName;var toNodeName=toEl.nodeName;var fromCodeStart,toCodeStart;if(fromNodeName===toNodeName){return true}fromCodeStart=fromNodeName.charCodeAt(0);toCodeStart=toNodeName.charCodeAt(0);if(fromCodeStart<=90&&toCodeStart>=97){return fromNodeName===toNodeName.toUpperCase()}else if(toCodeStart<=90&&fromCodeStart>=97){return toNodeName===fromNodeName.toUpperCase()}else{return false}}function createElementNS(name,namespaceURI){return!namespaceURI||namespaceURI===NS_XHTML?doc.createElement(name):doc.createElementNS(namespaceURI,name)}function moveChildren(fromEl,toEl){var curChild=fromEl.firstChild;while(curChild){var nextChild=curChild.nextSibling;toEl.appendChild(curChild);curChild=nextChild}return toEl}function syncBooleanAttrProp(fromEl,toEl,name){if(fromEl[name]!==toEl[name]){fromEl[name]=toEl[name];if(fromEl[name]){fromEl.setAttribute(name,"")}else{fromEl.removeAttribute(name)}}}var specialElHandlers={OPTION:function(fromEl,toEl){var parentNode=fromEl.parentNode;if(parentNode){var parentName=parentNode.nodeName.toUpperCase();if(parentName==="OPTGROUP"){parentNode=parentNode.parentNode;parentName=parentNode&&parentNode.nodeName.toUpperCase()}if(parentName==="SELECT"&&!parentNode.hasAttribute("multiple")){if(fromEl.hasAttribute("selected")&&!toEl.selected){fromEl.setAttribute("selected","selected");fromEl.removeAttribute("selected")}parentNode.selectedIndex=-1}}syncBooleanAttrProp(fromEl,toEl,"selected")},INPUT:function(fromEl,toEl){syncBooleanAttrProp(fromEl,toEl,"checked");syncBooleanAttrProp(fromEl,toEl,"disabled");if(fromEl.value!==toEl.value){fromEl.value=toEl.value}if(!toEl.hasAttribute("value")){fromEl.removeAttribute("value")}},TEXTAREA:function(fromEl,toEl){var newValue=toEl.value;if(fromEl.value!==newValue){fromEl.value=newValue}var firstChild=fromEl.firstChild;if(firstChild){var oldValue=firstChild.nodeValue;if(oldValue==newValue||!newValue&&oldValue==fromEl.placeholder){return}firstChild.nodeValue=newValue}},SELECT:function(fromEl,toEl){if(!toEl.hasAttribute("multiple")){var selectedIndex=-1;var i=0;var curChild=fromEl.firstChild;var optgroup;var nodeName;while(curChild){nodeName=curChild.nodeName&&curChild.nodeName.toUpperCase();if(nodeName==="OPTGROUP"){optgroup=curChild;curChild=optgroup.firstChild}else{if(nodeName==="OPTION"){if(curChild.hasAttribute("selected")){selectedIndex=i;break}i++}curChild=curChild.nextSibling;if(!curChild&&optgroup){curChild=optgroup.nextSibling;optgroup=null}}}fromEl.selectedIndex=selectedIndex}}};var ELEMENT_NODE=1;var DOCUMENT_FRAGMENT_NODE$1=11;var TEXT_NODE=3;var COMMENT_NODE=8;function noop(){}function defaultGetNodeKey(node){if(node){return node.getAttribute&&node.getAttribute("id")||node.id}}function morphdomFactory(morphAttrs){return function morphdom(fromNode,toNode,options){if(!options){options={}}if(typeof toNode==="string"){if(fromNode.nodeName==="#document"||fromNode.nodeName==="HTML"||fromNode.nodeName==="BODY"){var toNodeHtml=toNode;toNode=doc.createElement("html");toNode.innerHTML=toNodeHtml}else{toNode=toElement(toNode)}}else if(toNode.nodeType===DOCUMENT_FRAGMENT_NODE$1){toNode=toNode.firstElementChild}var getNodeKey=options.getNodeKey||defaultGetNodeKey;var onBeforeNodeAdded=options.onBeforeNodeAdded||noop;var onNodeAdded=options.onNodeAdded||noop;var onBeforeElUpdated=options.onBeforeElUpdated||noop;var onElUpdated=options.onElUpdated||noop;var onBeforeNodeDiscarded=options.onBeforeNodeDiscarded||noop;var onNodeDiscarded=options.onNodeDiscarded||noop;var onBeforeElChildrenUpdated=options.onBeforeElChildrenUpdated||noop;var skipFromChildren=options.skipFromChildren||noop;var addChild=options.addChild||function(parent,child){return parent.appendChild(child)};var childrenOnly=options.childrenOnly===true;var fromNodesLookup=Object.create(null);var keyedRemovalList=[];function addKeyedRemoval(key){keyedRemovalList.push(key)}function walkDiscardedChildNodes(node,skipKeyedNodes){if(node.nodeType===ELEMENT_NODE){var curChild=node.firstChild;while(curChild){var key=undefined;if(skipKeyedNodes&&(key=getNodeKey(curChild))){addKeyedRemoval(key)}else{onNodeDiscarded(curChild);if(curChild.firstChild){walkDiscardedChildNodes(curChild,skipKeyedNodes)}}curChild=curChild.nextSibling}}}function removeNode(node,parentNode,skipKeyedNodes){if(onBeforeNodeDiscarded(node)===false){return}if(parentNode){parentNode.removeChild(node)}onNodeDiscarded(node);walkDiscardedChildNodes(node,skipKeyedNodes)}function indexTree(node){if(node.nodeType===ELEMENT_NODE||node.nodeType===DOCUMENT_FRAGMENT_NODE$1){var curChild=node.firstChild;while(curChild){var key=getNodeKey(curChild);if(key){fromNodesLookup[key]=curChild}indexTree(curChild);curChild=curChild.nextSibling}}}indexTree(fromNode);function handleNodeAdded(el){onNodeAdded(el);var curChild=el.firstChild;while(curChild){var nextSibling=curChild.nextSibling;var key=getNodeKey(curChild);if(key){var unmatchedFromEl=fromNodesLookup[key];if(unmatchedFromEl&&compareNodeNames(curChild,unmatchedFromEl)){curChild.parentNode.replaceChild(unmatchedFromEl,curChild);morphEl(unmatchedFromEl,curChild)}else{handleNodeAdded(curChild)}}else{handleNodeAdded(curChild)}curChild=nextSibling}}function cleanupFromEl(fromEl,curFromNodeChild,curFromNodeKey){while(curFromNodeChild){var fromNextSibling=curFromNodeChild.nextSibling;if(curFromNodeKey=getNodeKey(curFromNodeChild)){addKeyedRemoval(curFromNodeKey)}else{removeNode(curFromNodeChild,fromEl,true)}curFromNodeChild=fromNextSibling}}function morphEl(fromEl,toEl,childrenOnly){var toElKey=getNodeKey(toEl);if(toElKey){delete fromNodesLookup[toElKey]}if(!childrenOnly){var beforeUpdateResult=onBeforeElUpdated(fromEl,toEl);if(beforeUpdateResult===false){return}else if(beforeUpdateResult instanceof HTMLElement){fromEl=beforeUpdateResult;indexTree(fromEl)}morphAttrs(fromEl,toEl);onElUpdated(fromEl);if(onBeforeElChildrenUpdated(fromEl,toEl)===false){return}}if(fromEl.nodeName!=="TEXTAREA"){morphChildren(fromEl,toEl)}else{specialElHandlers.TEXTAREA(fromEl,toEl)}}function morphChildren(fromEl,toEl){var skipFrom=skipFromChildren(fromEl,toEl);var curToNodeChild=toEl.firstChild;var curFromNodeChild=fromEl.firstChild;var curToNodeKey;var curFromNodeKey;var fromNextSibling;var toNextSibling;var matchingFromEl;outer:while(curToNodeChild){toNextSibling=curToNodeChild.nextSibling;curToNodeKey=getNodeKey(curToNodeChild);while(!skipFrom&&curFromNodeChild){fromNextSibling=curFromNodeChild.nextSibling;if(curToNodeChild.isSameNode&&curToNodeChild.isSameNode(curFromNodeChild)){curToNodeChild=toNextSibling;curFromNodeChild=fromNextSibling;continue outer}curFromNodeKey=getNodeKey(curFromNodeChild);var curFromNodeType=curFromNodeChild.nodeType;var isCompatible=undefined;if(curFromNodeType===curToNodeChild.nodeType){if(curFromNodeType===ELEMENT_NODE){if(curToNodeKey){if(curToNodeKey!==curFromNodeKey){if(matchingFromEl=fromNodesLookup[curToNodeKey]){if(fromNextSibling===matchingFromEl){isCompatible=false}else{fromEl.insertBefore(matchingFromEl,curFromNodeChild);if(curFromNodeKey){addKeyedRemoval(curFromNodeKey)}else{removeNode(curFromNodeChild,fromEl,true)}curFromNodeChild=matchingFromEl;curFromNodeKey=getNodeKey(curFromNodeChild)}}else{isCompatible=false}}}else if(curFromNodeKey){isCompatible=false}isCompatible=isCompatible!==false&&compareNodeNames(curFromNodeChild,curToNodeChild);if(isCompatible){morphEl(curFromNodeChild,curToNodeChild)}}else if(curFromNodeType===TEXT_NODE||curFromNodeType==COMMENT_NODE){isCompatible=true;if(curFromNodeChild.nodeValue!==curToNodeChild.nodeValue){curFromNodeChild.nodeValue=curToNodeChild.nodeValue}}}if(isCompatible){curToNodeChild=toNextSibling;curFromNodeChild=fromNextSibling;continue outer}if(curFromNodeKey){addKeyedRemoval(curFromNodeKey)}else{removeNode(curFromNodeChild,fromEl,true)}curFromNodeChild=fromNextSibling}if(curToNodeKey&&(matchingFromEl=fromNodesLookup[curToNodeKey])&&compareNodeNames(matchingFromEl,curToNodeChild)){if(!skipFrom){addChild(fromEl,matchingFromEl)}morphEl(matchingFromEl,curToNodeChild)}else{var onBeforeNodeAddedResult=onBeforeNodeAdded(curToNodeChild);if(onBeforeNodeAddedResult!==false){if(onBeforeNodeAddedResult){curToNodeChild=onBeforeNodeAddedResult}if(curToNodeChild.actualize){curToNodeChild=curToNodeChild.actualize(fromEl.ownerDocument||doc)}addChild(fromEl,curToNodeChild);handleNodeAdded(curToNodeChild)}}curToNodeChild=toNextSibling;curFromNodeChild=fromNextSibling}cleanupFromEl(fromEl,curFromNodeChild,curFromNodeKey);var specialElHandler=specialElHandlers[fromEl.nodeName];if(specialElHandler){specialElHandler(fromEl,toEl)}}var morphedNode=fromNode;var morphedNodeType=morphedNode.nodeType;var toNodeType=toNode.nodeType;if(!childrenOnly){if(morphedNodeType===ELEMENT_NODE){if(toNodeType===ELEMENT_NODE){if(!compareNodeNames(fromNode,toNode)){onNodeDiscarded(fromNode);morphedNode=moveChildren(fromNode,createElementNS(toNode.nodeName,toNode.namespaceURI))}}else{morphedNode=toNode}}else if(morphedNodeType===TEXT_NODE||morphedNodeType===COMMENT_NODE){if(toNodeType===morphedNodeType){if(morphedNode.nodeValue!==toNode.nodeValue){morphedNode.nodeValue=toNode.nodeValue}return morphedNode}else{morphedNode=toNode}}}if(morphedNode===toNode){onNodeDiscarded(fromNode)}else{if(toNode.isSameNode&&toNode.isSameNode(morphedNode)){return}morphEl(morphedNode,toNode,childrenOnly);if(keyedRemovalList){for(var i=0,len=keyedRemovalList.length;i<len;i++){var elToRemove=fromNodesLookup[keyedRemovalList[i]];if(elToRemove){removeNode(elToRemove,elToRemove.parentNode,false)}}}}if(!childrenOnly&&morphedNode!==fromNode&&fromNode.parentNode){if(morphedNode.actualize){morphedNode=morphedNode.actualize(fromNode.ownerDocument||doc)}fromNode.parentNode.replaceChild(morphedNode,fromNode)}return morphedNode}}var morphdom=morphdomFactory(morphAttrs);return morphdom});</script>
+<script>
+(function(){
+var FIN=new Date('2026-12-16T18:00:00-03:00').getTime();
+if(Date.now()<FIN&&location.search.indexOf('ver')<0){location.replace('./');return;}
+class DCLogic{constructor(p){this.props=p||{};this.state={};this._q=false;}
+setState(u){var prev=this.state;var part=typeof u==='function'?u(prev):u;if(!part)return;this.state=Object.assign({},prev,part);var self=this;
+if(!this._q){this._q=true;Promise.resolve().then(function(){self._q=false;self._render();if(self.componentDidUpdate)self.componentDidUpdate(self.props,self._last);});}
+this._last=prev;}}
+var Component=(function(){
+class Component extends DCLogic {
+// Los tops de la colección: 6 modelos. Cada color tiene su propia foto.
+// Para marcar un modelo como vendido, ponle agotado: true. Para dejar toda la tienda agotada, activa "Todo agotado" en las propiedades.
+// Cuando tengas fotos, nombres y precios, se completan aquí:
+// nombre (texto), precio (número en pesos, sin puntos), tallas, y por cada color: nombre, img (link de la foto).
+productosBase() {
+const T = ['XS-S', 'M', 'L'];
+const tonos = {
+'Negro': { bg: '#2A2220', fg: '#F4EEE4', fgSuave: '#D9CEC0' },
+'Marfil': { bg: '#EFE7D6', fg: '#4A3A33', fgSuave: '#4A3A33' },
+'Amarillo canario': { bg: '#F0D23C', fg: '#4A3A33', fgSuave: '#4A3A33' },
+'Café': { bg: '#7A5848', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
+'Azul': { bg: '#2F4A6B', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
+'Blanco': { bg: '#F7F4EE', fg: '#4A3A33', fgSuave: '#4A3A33' },
+'Café gasa': { bg: '#A58A74', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
+'Café oscuro': { bg: '#4B3228', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
+'Negro transparente': { bg: '#2A2220', fg: '#F4EEE4', fgSuave: '#D9CEC0' },
+'Negro no tan transparente': { bg: '#2A2220', fg: '#F4EEE4', fgSuave: '#D9CEC0' },
+'Por definir': { bg: '#CFC3B4', fg: '#4A3A33', fgSuave: '#4A3A33' }
+};
+const planos = ['plano torso, sin rostro', 'de perfil', 'espejo, plano medio', 'espalda, detalle', 'desde arriba, cuerpo entero', 'luz de pared'];
+let k = 0;
+const precios = { t1: 25990, t2: 25990, t2n: 25990, t3: 18990, t4: 20990, t5: 20990, t6: 25990 };
+const fotos = {
+'t1|Marfil': ['fotos/cinta-marfil.jpg'],
+'t1|Amarillo canario': ['fotos/cinta-canario.jpg'],
+'t2|Marfil': ['fotos/strapless-marfil.jpg'],
+'t2n|Negro': ['fotos/strapless-negro.jpg'],
+'t3|Café oscuro': ['fotos/halter-caida-cafe-oscuro-1.jpg', 'fotos/halter-caida-cafe-oscuro-2.jpg'],
+'t3|Café gasa': ['fotos/halter-caida-cafe-gasa-1.jpg', 'fotos/halter-caida-cafe-gasa-2.jpg'],
+'t4|Blanco': ['fotos/halter-transparente-blanco-1.jpg', 'fotos/halter-transparente-blanco-2.jpg'],
+'t5|Negro no tan transparente': ['fotos/halter-no-tan-transparente-negro-1.jpg', 'fotos/halter-no-tan-transparente-negro-2.jpg'],
+'t5|Negro transparente': ['fotos/halter-transparente-negro-1.jpg', 'fotos/halter-transparente-negro-2.jpg'],
+'t6|Marfil': ['fotos/strapless-abertura-marfil.jpg']
+};
+const modelo = (id, colores, nombre, tallas) => ({
+id: id, nombre: nombre || null, precio: precios[id] || null, tallas: tallas || T,
+colores: colores.map((n) => Object.assign({ nombre: n, imgs: fotos[id + '|' + n] || [], img: (fotos[id + '|' + n] || [])[0] || '', fotoNota: '[Foto · ' + n + ' · ' + planos[k++ % planos.length] + ']' }, tonos[n]))
+});
+return [
+modelo('t1', ['Marfil', 'Amarillo canario'], 'Top con cinta'),
+modelo('t4', ['Blanco'], 'Halter transparente'),
+(() => { const m = Object.assign(modelo('t5', ['Negro transparente', 'Negro no tan transparente'], 'Halter transparente'), { unido: true }); m.colores[0].fotoNota = 'Foto próximamente'; return m; })(),
+modelo('t2', ['Marfil'], 'Strapless con transparencia'),
+Object.assign(modelo('t3', ['Café gasa', 'Café oscuro'], 'Halter con caída', ['Talla única']), { unido: true }),
+modelo('t6', ['Marfil'], 'Strapless con abertura'),
+modelo('t2n', ['Negro'], 'Strapless con transparencia')
+];
+}
+
+componentDidMount() {
+try {
+const raw = window.localStorage.getItem('odakora-carrito-v2');
+if (raw) {
+const c = JSON.parse(raw);
+if (Array.isArray(c)) this.setState({ cart: c });
+}
+} catch (e) {}
+}
+
+componentDidUpdate(prevProps, prevState) {
+if (prevState && prevState.cart !== this.state.cart) {
+try {
+window.localStorage.setItem('odakora-carrito-v2', JSON.stringify(this.state.cart || []));
+} catch (e) {}
+}
+}
+
+irA(id) {
+return (e) => {
+try {
+const raiz = e && e.currentTarget && e.currentTarget.getRootNode ? e.currentTarget.getRootNode() : document;
+const el = (raiz.getElementById ? raiz.getElementById(id) : null) || document.getElementById(id);
+if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+} catch (err) {}
+};
+}
+
+agregar(p, talla, color) {
+if (p.agotado) return;
+if (!talla) {
+this.setState({ falta: p.id + '|' + color });
+return;
+}
+this.setState((s) => {
+const cart = (s.cart || []).map((x) => Object.assign({}, x));
+const usado = cart.filter((x) => x.id === p.id && x.color === color).reduce((a, x) => a + x.qty, 0);
+if (usado >= (p.max || 3)) {
+return { carritoAbierto: true, aviso: 'Máximo 3 unidades por color de cada modelo.' };
+}
+const ya = cart.find((x) => x.id === p.id && x.talla === talla && x.color === color);
+if (ya) ya.qty += 1;
+else cart.push({ id: p.id, talla: talla, color: color, qty: 1 });
+return { cart: cart, carritoAbierto: true, falta: null, aviso: '' };
+});
+}
+
+cambiar(l, d) {
+this.setState((s) => {
+let cart = (s.cart || []).map((x) => Object.assign({}, x));
+const x = cart.find((y) => y.id === l.id && y.talla === l.talla && y.color === l.color);
+if (!x) return null;
+if (d > 0) {
+const pp = this.productosBase().find((q) => q.id === l.id) || {};
+const usado = cart.filter((y) => y.id === l.id && y.color === l.color).reduce((a, y) => a + y.qty, 0);
+if (usado >= (pp.max || 3)) return { aviso: 'Máximo 3 unidades por color de cada modelo.' };
+}
+x.qty += d;
+if (x.qty <= 0) cart = cart.filter((y) => y !== x);
+return { cart: cart, aviso: '' };
+});
+}
+
+renderVals() {
+const st = this.state || {};
+const claves = { 'Montserrat': 'montserrat', 'Outfit': 'outfit', 'Red Hat Display': 'redhat', 'Urbanist': 'urbanist' };
+const lanzado = this.props.lanzado ?? true;
+const todo = !!(this.props.todoAgotado ?? false);
+const base = this.productosBase().map((p) => Object.assign({}, p, { agotado: todo || !!p.agotado }));
+const fmt = (n) => '$' + Math.round(n).toLocaleString('es-CL');
+const chip = (on) => (todo ? 'opacity: 0.45; pointer-events: none; ' : '') + 'font: inherit; display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; box-sizing: border-box; padding: 0 16px; border-radius: 999px; border: 1.5px solid #4A3A33; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer; ' + (on ? 'background: #4A3A33; color: #F4EEE4' : 'background: transparent; color: #4A3A33');
+const chipC = (on) => chip(on).replace('opacity: 0.45; pointer-events: none; ', '');
+const tallaSel = st.tallaSel || {};
+const colorSel = st.colorSel || {};
+const fotoSel = st.fotoSel || {};
+const cart = (st.cart || []).filter((l) => { const pp = base.find((x) => x.id === l.id); return pp && pp.colores.some((c) => c.nombre === l.color); });
+
+const tarjeta = (p, num, colorFijo) => {
+const unido = !!p.unido;
+const clave = p.id + '|' + (unido ? '' : colorFijo);
+const talla = tallaSel[clave] || (p.tallas.length === 1 ? p.tallas[0] : null);
+const nombreColor = unido ? (p.colores.some((c) => c.nombre === colorSel[p.id]) ? colorSel[p.id] : p.colores[0].nombre) : colorFijo;
+const col = p.colores.find((c) => c.nombre === nombreColor);
+const lista = col.imgs || [];
+const fk = clave + '|' + nombreColor;
+const fi = lista.length ? (fotoSel[fk] || 0) % lista.length : 0;
+return {
+num: num,
+variasFotos: lista.length > 1,
+puntos: lista.map((x, i) => ({ estilo: 'width: 7px; height: 7px; border-radius: 999px; background: #F4EEE4; box-shadow: 0 0 0 1px rgba(74,58,51,0.35); opacity: ' + (i === fi ? '1' : '0.45') })),
+siguienteFoto: () => this.setState((s) => ({ fotoSel: Object.assign({}, s.fotoSel || {}, { [fk]: fi + 1 }) })),
+agotado: !!p.agotado,
+textoBoton: p.agotado ? 'Agotado' : 'Agregar al carrito',
+disponible: !p.agotado,
+claseBoton: p.agotado ? '' : 'odk-pill-line',
+estiloBoton: p.agotado ? 'border-style: dashed; border-color: rgba(74,58,51,0.45); color: #6F625A; cursor: not-allowed; pointer-events: none' : '',
+estiloImg: '',
+estiloMarco: '',
+nombre: p.nombre || '[Nombre del top]',
+precioTexto: p.precio == null ? '[Precio]' : fmt(p.precio),
+bg: col.bg, fg: col.fg, fgSuave: col.fgSuave, fotoNota: col.fotoNota,
+img: lista.length ? lista[fi] : '', tieneImg: lista.length > 0, sinImg: lista.length === 0,
+colorLinea: nombreColor,
+variasColores: unido && p.colores.length > 1,
+faltaTalla: st.falta === clave,
+colores: p.colores.map((c) => ({
+nombre: c.nombre,
+elegida: c.nombre === nombreColor,
+estilo: chipC(c.nombre === nombreColor),
+elegir: () => this.setState((s) => ({ colorSel: Object.assign({}, s.colorSel || {}, { [p.id]: c.nombre }) }))
+})),
+tallas: p.tallas.map((t) => ({
+nombre: t,
+elegida: t === talla,
+estilo: chip(t === talla),
+elegir: () => this.setState((s) => ({ tallaSel: Object.assign({}, s.tallaSel || {}, { [clave]: t }), falta: null }))
+})),
+agregar: () => this.agregar(p, talla, nombreColor)
+};
+};
+const productos = [];
+base.forEach((p) => { if (p.unido) productos.push(tarjeta(p, String(productos.length + 1), null)); else p.colores.forEach((c) => productos.push(tarjeta(p, String(productos.length + 1), c.nombre))); });
+
+const lineas = cart.map((l) => {
+const p = base.find((x) => x.id === l.id);
+if (!p) return null;
+const col = p.colores.find((c) => c.nombre === l.color);
+return {
+nombre: p.nombre || '[Nombre del top]',
+talla: l.talla, tallaTexto: l.talla === 'Talla única' ? l.talla : 'Talla ' + l.talla, color: l.color, qty: l.qty,
+bg: col.bg, img: col.img, tieneImg: !!col.img,
+precioTexto: p.precio == null ? '[Precio]' : fmt(p.precio * l.qty),
+menos: () => this.cambiar(l, -1),
+mas: () => this.cambiar(l, 1),
+quitar: () => this.cambiar(l, -99)
+};
+}).filter(Boolean);
+
+const validas = cart.filter((l) => base.find((x) => x.id === l.id));
+const totalItems = validas.reduce((a, l) => a + l.qty, 0);
+const conPrecio = validas.length > 0 && validas.every((l) => base.find((x) => x.id === l.id).precio != null);
+const total = validas.reduce((a, l) => a + (base.find((x) => x.id === l.id).precio || 0) * l.qty, 0);
+
+const resumen = validas.map((l, i) => {
+const p = base.find((x) => x.id === l.id);
+const nombre = p.nombre || ('Top ' + (base.indexOf(p) + 1));
+return (i + 1) + ') ' + nombre + ' · ' + (l.talla === 'Talla única' ? l.talla : 'Talla ' + l.talla) + ' · ' + l.color + ' · x' + l.qty + (p.precio != null ? ' — ' + fmt(p.precio * l.qty) : '');
+}).join('\n');
+const msg = 'Hola! Quiero hacer este pedido en Odakora:\n\n' + resumen + '\n\n' + (conPrecio ? 'Total: ' + fmt(total) : 'Total: por confirmar') + '\n\nQuedo pendiente de los datos de pago y envío.';
+
+return {
+fuenteClave: claves[this.props.tipografia ?? 'Montserrat'] || 'montserrat',
+enCuenta: !lanzado,
+salio: lanzado,
+productos: productos,
+puedeComprar: !todo,
+heroFinal: todo ? 'está agotada.' : 'ya está disponible.',
+textoColeccion: todo ? 'Gracias por acompañarnos. Síguenos en Instagram para enterarte de lo que viene.' : 'Elige tu talla, agrégalo al carrito y envía tu pedido por WhatsApp.',
+lineas: lineas,
+totalItems: totalItems,
+hayItems: totalItems > 0,
+sinItems: totalItems === 0,
+totalTexto: conPrecio ? fmt(total) : 'Se confirma por WhatsApp',
+aviso: st.aviso || '',
+hayAviso: !!st.aviso,
+carritoAbierto: !!st.carritoAbierto,
+mostrarFlotante: totalItems > 0 && !st.carritoAbierto,
+irDrop: this.irA('drop'),
+irComoComprar: this.irA('como-comprar'),
+abrirCarrito: () => this.setState({ carritoAbierto: true }),
+cerrarCarrito: () => this.setState({ carritoAbierto: false, aviso: '' }),
+linkWhatsapp: 'https://wa.me/56984247199?text=' + encodeURIComponent(msg)
+};
+}
+}
+
+return Component;})();
+var TEMPLATE=document.getElementById('tpl').innerHTML;
+var tpl=document.createElement('template');tpl.innerHTML=TEMPLATE;
+var VOID={img:1,br:1,hr:1,input:1,meta:1,link:1};
+var RE=/\{\{\s*([\w.]+)\s*\}\}/g;
+function look(path,scope){var v=scope;var parts=path.split('.');for(var i=0;i<parts.length;i++){if(v==null)return undefined;v=v[parts[i]];}return v;}
+function fill(str,scope){return str.replace(RE,function(_,p){var v=look(p,scope);return v==null?'':String(v);});}
+function val(str,scope){var m=/^\s*\{\{\s*([\w.]+)\s*\}\}\s*$/.exec(str||'');return m?look(m[1],scope):fill(str||'',scope);}
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function escA(t){return esc(t).replace(/"/g,'&quot;');}
+var handlers=[];
+function kids(n,scope,out){for(var c=n.firstChild;c;c=c.nextSibling)walk(c,scope,out);}
+function walk(n,scope,out){
+if(n.nodeType===3){out.push(esc(fill(n.nodeValue,scope)));return;}
+if(n.nodeType!==1)return;
+var tag=n.tagName.toLowerCase();
+if(tag==='sc-if'){if(val(n.getAttribute('value'),scope))kids(n,scope,out);return;}
+if(tag==='sc-for'){var list=val(n.getAttribute('list'),scope)||[];var as=n.getAttribute('as');for(var i=0;i<list.length;i++){var sc=Object.create(scope);sc[as]=list[i];kids(n,sc,out);}return;}
+out.push('<'+tag);
+for(var k=0;k<n.attributes.length;k++){var a=n.attributes[k];if(/^hint-/.test(a.name))continue;
+if(a.name==='onclick'){var h=val(a.value,scope);if(typeof h==='function'){handlers.push(h);out.push(' data-h="'+(handlers.length-1)+'"');}continue;}
+out.push(' '+a.name+'="'+escA(fill(a.value,scope))+'"');}
+out.push('>');
+if(!VOID[tag]){kids(n,scope,out);out.push('</'+tag+'>');}
+}
+var app=document.getElementById('app');
+var comp=new Component({tipografia:'Montserrat',lanzado:true,todoAgotado:false});
+comp._render=function(){var vals=comp.renderVals();handlers=[];var out=[];kids(tpl.content,vals,out);
+var next=document.createElement('div');next.id='app';next.className=app.className;next.innerHTML=out.join('');
+if(window.morphdom)morphdom(app,next,{childrenOnly:true});else app.innerHTML=next.innerHTML;};
+app.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-h]');if(!t)return;var f=handlers[+t.getAttribute('data-h')];if(f)f({currentTarget:t,target:e.target});});
+comp._render();
+if(comp.componentDidMount)comp.componentDidMount();
+})();
+</script>
+</body>
+</html>
