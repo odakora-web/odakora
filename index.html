@@ -103,6 +103,7 @@ function p(n){return n<10?'0'+n:''+n}
 function tick(){
 var t=fin-Date.now();
 if(t<=0){
+location.replace('tienda.html');
 $('cuenta').hidden=true;$('listo').hidden=false;$('fecha').hidden=true;$('adelantos').hidden=true;
 var c=$('cta');c.firstChild.nodeValue='Pídela por WhatsApp ';
 c.href='https://wa.me/56984247199?text=Hola!%20Quiero%20hacer%20un%20pedido%20de%20la%20primera%20colecci%C3%B3n%20de%20Odakora.';
