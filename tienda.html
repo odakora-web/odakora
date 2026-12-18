@@ -311,6 +311,7 @@ const tonos = {
 'Amarillo canario': { bg: '#F0D23C', fg: '#4A3A33', fgSuave: '#4A3A33' },
 'Café': { bg: '#7A5848', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
 'Azul': { bg: '#2F4A6B', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
+'Azul marino': { bg: '#232B45', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
 'Blanco': { bg: '#F7F4EE', fg: '#4A3A33', fgSuave: '#4A3A33' },
 'Café gasa': { bg: '#A58A74', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
 'Café oscuro': { bg: '#4B3228', fg: '#F4EEE4', fgSuave: '#F4EEE4' },
@@ -320,8 +321,9 @@ const tonos = {
 };
 const planos = ['plano torso, sin rostro', 'de perfil', 'espejo, plano medio', 'espalda, detalle', 'desde arriba, cuerpo entero', 'luz de pared'];
 let k = 0;
-const precios = { t1: 25990, t2: 25990, t2n: 25990, t3: 18990, t4: 20990, t5: 20990, t6: 25990 };
+const precios = { t0: 18990, t1: 25990, t2: 25990, t2n: 25990, t3: 18990, t4: 18990, t5: 18990, t6: 25990 };
 const fotos = {
+'t0|Azul marino': ['fotos/cinta-azul-1.jpg', 'fotos/cinta-azul-2.jpg'],
 't1|Marfil': ['fotos/cinta-marfil.jpg'],
 't1|Amarillo canario': ['fotos/cinta-canario.jpg'],
 't2|Marfil': ['fotos/strapless-marfil.jpg'],
@@ -338,6 +340,7 @@ id: id, nombre: nombre || null, precio: precios[id] || null, tallas: tallas || T
 colores: colores.map((n) => Object.assign({ nombre: n, imgs: fotos[id + '|' + n] || [], img: (fotos[id + '|' + n] || [])[0] || '', fotoNota: '[Foto · ' + n + ' · ' + planos[k++ % planos.length] + ']' }, tonos[n]))
 });
 return [
+modelo('t0', ['Azul marino'], 'Top con cinta'),
 modelo('t1', ['Marfil', 'Amarillo canario'], 'Top con cinta'),
 modelo('t4', ['Blanco'], 'Halter transparente'),
 (() => { const m = Object.assign(modelo('t5', ['Negro transparente', 'Negro no tan transparente'], 'Halter transparente'), { unido: true }); m.colores[0].fotoNota = 'Foto próximamente'; return m; })(),
